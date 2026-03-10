@@ -6,4 +6,4 @@ Frontend Developer | React, Redux Toolkit, React Router, MUI | Buliding Responsi
 
 ⚒️ Tech Stack:  React, Redux Toolkit, React Router, MUI, JavaScript(ES6+)
 
-📫 Connect with me: [LinkedIn](https://www.linkedin.com/in/abdala-zeinalabin-6b19513a1/) | [Email](mailto:abdalazeinalabidn@gmail.com)
+📫 Connect with me: [LinkedIn](https://www.linkedin.com/in/abdullah-zein-alabdin-6b19513a1/) | [Email](mailto:abdalazeinalabidn@gmail.com)
